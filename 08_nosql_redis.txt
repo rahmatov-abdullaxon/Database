@@ -1,0 +1,14 @@
+FLUSHDB
+SET invoice:101:remaining_cents 14000 EX 2592000
+SET invoice:102:remaining_cents 56000 EX 2592000
+DECRBY invoice:102:remaining_cents 20000
+DECRBY invoice:102:remaining_cents 15000
+INCRBY metrics:2026-11-27:payments_received_count 2
+INCRBY metrics:2026-11-27:revenue_collected_cents 35000
+EXPIRE metrics:2026-11-27:payments_received_count 604800
+EXPIRE metrics:2026-11-27:revenue_collected_cents 604800
+GET invoice:101:remaining_cents
+GET invoice:102:remaining_cents
+TTL invoice:102:remaining_cents
+GET metrics:2026-11-27:payments_received_count
+GET metrics:2026-11-27:revenue_collected_cents

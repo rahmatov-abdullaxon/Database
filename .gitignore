@@ -1,0 +1,26 @@
+# Coursework and local exclusions
+/DBS.CW1.23919.pdf
+.env
+.env.*
+!.env.example
+.pgpass
+.pg_service.conf
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+*.backup
+*.bak
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*~
+*.sw?
+.DS_Store
+Thumbs.db
+desktop.ini
+.directory
+.cache/
+.Trash-*/
